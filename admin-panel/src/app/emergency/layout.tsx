@@ -43,7 +43,7 @@ export default function EmergencyLayout({ children }: { children: React.ReactNod
             <Activity className="w-5 h-5 text-white" />
           </div>
           <div>
-            <h1 className="text-base font-bold text-gray-900  tracking-tight">{t('MED-ID')}</h1>
+            <h1 className="text-base font-bold text-gray-900  tracking-tight">{t('MEDARCH')}</h1>
             <p className="text-[10px] text-gray-500  font-medium tracking-wider uppercase">{t('Emergency')}</p>
           </div>
         </div>
@@ -112,7 +112,7 @@ export default function EmergencyLayout({ children }: { children: React.ReactNod
               </button>
               <div>
                 <h1 className="text-lg sm:text-xl font-bold text-gray-900 ">{title}</h1>
-                <p className="text-xs text-gray-500  hidden sm:block">{t('MED-ID Emergency Response')}</p>
+                <p className="text-xs text-gray-500  hidden sm:block">{t('MEDARCH Emergency Response')}</p>
               </div>
             </div>
             <div className="flex items-center gap-2 sm:gap-3">

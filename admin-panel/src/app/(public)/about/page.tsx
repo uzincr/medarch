@@ -18,11 +18,11 @@ const fadeUp = {
 };
 
 const timeline = [
-  { year: '2023 Q1', title: t('The Idea'), desc: t('MED-ID was conceived by a team of healthcare professionals and security experts who recognized the critical need for instant medical data access in emergencies.') },
+  { year: '2023 Q1', title: t('The Idea'), desc: t('MEDARCH was conceived by a team of healthcare professionals and security experts who recognized the critical need for instant medical data access in emergencies.') },
   { year: '2023 Q3', title: t('MVP Launch'), desc: t('Beta version launched with 5 partner clinics, featuring biometric authentication and basic medical profile management.') },
   { year: '2024 Q1', title: t('Emergency Access'), desc: t('Revolutionary emergency QR access system launched, allowing first responders to access critical patient data instantly.') },
   { year: '2024 Q3', title: t('Global Expansion'), desc: t('Expanded to 15 countries. HIPAA and GDPR compliance achieved. Partner network grew to 500+ clinics.') },
-  { year: '2025 Q1', title: t('OneID Platform'), desc: t('Universal MED-ID OneID launched, enabling seamless medical identity across all healthcare providers worldwide.') },
+  { year: '2025 Q1', title: t('OneID Platform'), desc: t('Universal MEDARCH OneID launched, enabling seamless medical identity across all healthcare providers worldwide.') },
   { year: '2025 Q3', title: t('AI Integration'), desc: t('AI-powered health insights and predictive analytics added. Emergency response time reduced by 60%.') },
   { year: '2026', title: t('Today'), desc: t('3,200+ clinics, 8,600+ doctors, 1.2M+ users across 45+ countries. Continuously innovating for better healthcare.') },
 ];
@@ -97,7 +97,7 @@ export default function AboutPage() {
               <span className="text-primary">{t('Medical Identity')}</span>
             </h1>
             <p className="mt-6 text-lg text-gray-600  max-w-2xl mx-auto leading-relaxed">
-              {t("MED-ID was born from a simple yet powerful idea: no one should ever be denied timely medical care because their medical history is inaccessible. We are building a world where your complete medical identity is always available, always secure, and always under your control.")}
+              {t("MEDARCH was born from a simple yet powerful idea: no one should ever be denied timely medical care because their medical history is inaccessible. We are building a world where your complete medical identity is always available, always secure, and always under your control.")}
             </p>
           </motion.div>
         </div>

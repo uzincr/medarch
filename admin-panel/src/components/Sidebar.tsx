@@ -8,7 +8,7 @@ import { t } from '@/lib/i18n';
 import {
   LayoutDashboard, Users, Building2, Stethoscope,
   BarChart3, ScrollText, Bell, Settings, LogOut, X,
-  AlertTriangle
+  AlertTriangle, Pill, Database, ShoppingBag
 } from 'lucide-react';
 
 const navSections = [
@@ -24,14 +24,22 @@ const navSections = [
       { path: '/admin/users', label: t('Users'), icon: Users },
       { path: '/admin/doctors', label: t('Doctors'), icon: Stethoscope },
       { path: '/admin/clinics', label: t('Clinics'), icon: Building2 },
+      { path: '/admin/inn-catalog', label: t('INN Directory'), icon: Pill },
     ],
   },
   {
     title: t('Monitoring'),
     items: [
       { path: '/admin/analytics', label: t('Analytics'), icon: BarChart3 },
+      { path: '/admin/bigdata-analytics', label: t('Big Data Analytics'), icon: Database },
       { path: '/admin/access-logs', label: t('Access Logs'), icon: ScrollText },
       { path: '/admin/emergency', label: t('Emergency'), icon: AlertTriangle },
+    ],
+  },
+  {
+    title: t('Pharmacy POS'),
+    items: [
+      { path: '/admin/pos-simulator', label: t('POS Simulator'), icon: ShoppingBag },
     ],
   },
   {
@@ -61,9 +69,9 @@ export default function Sidebar({ isOpen, onClose }: SidebarProps) {
     <div className="flex flex-col h-full">
       <div className="flex items-center justify-between px-6 py-5 border-b border-gray-100 ">
         <div className="flex items-center gap-3">
-          <Image src="/logo.jpg" alt="MED-ID" width={36} height={36} className="rounded-xl" />
+          <Image src="/logo.jpg" alt="MEDARCH" width={36} height={36} className="rounded-xl" />
           <div>
-            <h1 className="text-base font-bold text-gray-900  tracking-tight">{t('MED-ID')}</h1>
+            <h1 className="text-base font-bold text-gray-900  tracking-tight">{t('MEDARCH')}</h1>
             <p className="text-[10px] text-gray-500  font-medium tracking-wider uppercase">{t('Admin Panel')}</p>
           </div>
         </div>
@@ -114,7 +122,7 @@ export default function Sidebar({ isOpen, onClose }: SidebarProps) {
 
       <div className="px-3 py-4 border-t border-gray-100 ">
         <button
-          onClick={() => { document.cookie = 'medid_role=; path=/; max-age=0'; window.location.href = '/login'; }}
+          onClick={() => { document.cookie = 'medarch_role=; path=/; max-age=0'; window.location.href = '/login'; }}
           className="w-full flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium text-gray-600  hover:bg-emergency/10 hover:text-emergency transition-all duration-200"
         >
           <LogOut className="w-5 h-5" />

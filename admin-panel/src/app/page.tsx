@@ -136,7 +136,7 @@ export default function HomePage() {
                 <span className="text-primary">{t('Secured by Biometrics')}</span>
               </h1>
               <p className="mt-6 text-lg text-gray-600  leading-relaxed max-w-xl">
-                {t('MED-ID gives you instant, secure access to your complete medical history. One identity that works everywhere — from your local clinic to emergency rooms worldwide.')}
+                {t('MEDARCH gives you instant, secure access to your complete medical history. One identity that works everywhere — from your local clinic to emergency rooms worldwide.')}
               </p>
               <div className="flex flex-wrap gap-4 mt-8">
                 <Link
@@ -219,7 +219,7 @@ export default function HomePage() {
               {t("Platformani Demo Videosini Ko'ring")}
             </h2>
             <p className="mt-3 text-gray-600 ">
-              {t('See how MED-ID works in 2 minutes')}
+              {t('See how MEDARCH works in 2 minutes')}
             </p>
           </motion.div>
           <motion.div
@@ -319,12 +319,12 @@ export default function HomePage() {
               {t('How Emergency Access Works')}
             </h2>
             <p className="mt-4 text-gray-600 ">
-              {t('When every second counts, MED-ID provides instant access to critical medical information.')}
+              {t('When every second counts, MEDARCH provides instant access to critical medical information.')}
             </p>
           </motion.div>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
             {[
-              { step: 1, icon: <ScanLine className="w-6 h-6" />, title: t('QR Scan'), desc: t('First responder scans your MED-ID QR code from phone or wristband') },
+              { step: 1, icon: <ScanLine className="w-6 h-6" />, title: t('QR Scan'), desc: t('First responder scans your MEDARCH QR code from phone or wristband') },
               { step: 2, icon: <Shield className="w-6 h-6" />, title: t('Instant Access'), desc: t('Critical info - blood type, allergies, medications - unlocked instantly') },
               { step: 3, icon: <HeartPulse className="w-6 h-6" />, title: t('Emergency Treatment'), desc: t('Medical team provides informed care with complete patient history') },
               { step: 4, icon: <Bell className="w-6 h-6" />, title: t('Profile Update'), desc: t('You receive immediate notification of access with full audit trail') },
@@ -454,7 +454,7 @@ export default function HomePage() {
               <span className="text-primary">{t('Healthcare Professionals')}</span>
             </h2>
             <p className="mt-4 text-gray-600 ">
-              {t('See what medical professionals and patients say about MED-ID.')}
+              {t('See what medical professionals and patients say about MEDARCH.')}
             </p>
           </motion.div>
           {testimonials.length > 0 && (
@@ -554,7 +554,7 @@ export default function HomePage() {
               {t('Ready to Get Started?')}
             </h2>
             <p className="text-lg text-gray-600  mb-8">
-              {t('Join millions of users who trust MED-ID with their medical identity.')}
+              {t('Join millions of users who trust MEDARCH with their medical identity.')}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <div className="flex glass rounded-xl p-1.5 max-w-md mx-auto sm:mx-0">
@@ -589,7 +589,7 @@ export default function HomePage() {
                 {t('Latest from')}{' '}
                 <span className="text-primary">{t('Our Blog')}</span>
               </h2>
-              <p className="mt-2 text-gray-600 ">{t('Insights and updates from the MED-ID team.')}</p>
+              <p className="mt-2 text-gray-600 ">{t('Insights and updates from the MEDARCH team.')}</p>
             </div>
             <Link href="/blog" className="hidden sm:inline-flex items-center gap-1 text-sm font-medium text-primary hover:text-primary-dark transition-colors">
               {t('View All')} <ArrowRight className="w-4 h-4" />

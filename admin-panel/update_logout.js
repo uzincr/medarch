@@ -29,7 +29,7 @@ walk(path.join(__dirname, 'src'), function(err, results) {
   const files = results.filter(f => f.endsWith('Sidebar.tsx') || f.endsWith('layout.tsx'));
   files.forEach(file => {
     let content = fs.readFileSync(file, 'utf8');
-    const newContent = content.replace(/onClick=\{\(\) => router\.push\('(?:\/login|\/role-selection)'\)\}/g, "onClick={() => { document.cookie = 'medid_role=; path=/; max-age=0'; router.push('/login'); }}");
+    const newContent = content.replace(/onClick=\{\(\) => router\.push\('(?:\/login|\/role-selection)'\)\}/g, "onClick={() => { document.cookie = 'medarch_role=; path=/; max-age=0'; router.push('/login'); }}");
     if(content !== newContent) {
       fs.writeFileSync(file, newContent, 'utf8');
       console.log('Updated', file);

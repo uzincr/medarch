@@ -173,7 +173,7 @@ export default function UsersPage() {
       >
         <div className="space-y-4">
           <FormInput label={t('Full Name')} value={form.name} onChange={e => setForm({ ...form, name: e.target.value })} error={formErrors.name} placeholder="John Doe" />
-          <FormInput label={t('Email')} type="email" value={form.email} onChange={e => setForm({ ...form, email: e.target.value })} error={formErrors.email} placeholder="john@medid.com" />
+          <FormInput label={t('Email')} type="email" value={form.email} onChange={e => setForm({ ...form, email: e.target.value })} error={formErrors.email} placeholder="john@medarch.com" />
           <FormInput label={t('Role')} as="select" value={form.role} onChange={e => setForm({ ...form, role: e.target.value as User['role'] })} options={ROLE_OPTIONS} />
           <FormInput label={t('Status')} as="select" value={form.status} onChange={e => setForm({ ...form, status: e.target.value as User['status'] })} options={STATUS_OPTIONS} />
         </div>

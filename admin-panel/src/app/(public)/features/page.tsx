@@ -19,7 +19,7 @@ const fadeUp = {
 const pageFeatures = [
   {
     title: t('Biometric Security'),
-    desc: t('Advanced biometric authentication ensures that only you can access your medical profile. Using fingerprint and facial recognition technology, MED-ID provides security that passwords simply cannot match.'),
+    desc: t('Advanced biometric authentication ensures that only you can access your medical profile. Using fingerprint and facial recognition technology, MEDARCH provides security that passwords simply cannot match.'),
     gradient: 'from-primary/20 to-primary/5',
     icon: <Shield className="w-6 h-6" />,
     details: [
@@ -32,7 +32,7 @@ const pageFeatures = [
   },
   {
     title: t('Emergency Access'),
-    desc: t('When every second counts, MED-ID provides emergency responders with instant access to your critical medical information through a simple QR code scan.'),
+    desc: t('When every second counts, MEDARCH provides emergency responders with instant access to your critical medical information through a simple QR code scan.'),
     gradient: 'from-emergency/20 to-emergency/5',
     icon: <AlertTriangle className="w-6 h-6" />,
     details: [
@@ -45,7 +45,7 @@ const pageFeatures = [
   },
   {
     title: t('Universal Medical ID'),
-    desc: t('Your MED-ID works everywhere. One identity that connects you with healthcare providers across clinics, hospitals, and countries.'),
+    desc: t('Your MEDARCH works everywhere. One identity that connects you with healthcare providers across clinics, hospitals, and countries.'),
     gradient: 'from-secondary/20 to-secondary/5',
     icon: <Fingerprint className="w-6 h-6" />,
     details: [
@@ -116,7 +116,7 @@ export default function FeaturesPage() {
               <span className="text-primary">{t('Better Healthcare')}</span>
             </h1>
             <p className="mt-6 text-lg text-gray-600  max-w-2xl mx-auto leading-relaxed">
-              {t('Discover how MED-ID transforms medical identity management with cutting-edge technology designed to protect, inform, and empower.')}
+              {t('Discover how MEDARCH transforms medical identity management with cutting-edge technology designed to protect, inform, and empower.')}
             </p>
           </motion.div>
         </div>
@@ -182,10 +182,10 @@ export default function FeaturesPage() {
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div {...fadeUp}>
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900  mb-4">
-              {t('Experience the Power of MED-ID')}
+              {t('Experience the Power of MEDARCH')}
             </h2>
             <p className="text-lg text-gray-600  mb-8">
-              {t('Join millions who already trust MED-ID with their medical identity.')}
+              {t('Join millions who already trust MEDARCH with their medical identity.')}
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link

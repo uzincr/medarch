@@ -215,7 +215,7 @@ export default function ProfilePage() {
               <p className="text-lg font-bold text-gray-900 ">{item.value}</p>
               <p className="text-[10px] text-gray-400 flex items-center gap-1 mt-1">
                 <ShieldCheck className="w-3 h-3" />
-                {t('Verified by MED-ID')}
+                {t('Verified by MEDARCH')}
               </p>
             </div>
           ))}

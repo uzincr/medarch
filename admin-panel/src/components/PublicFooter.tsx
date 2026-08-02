@@ -20,11 +20,11 @@ export default function PublicFooter() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12">
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-2 text-white hover:opacity-80 transition-opacity">
-              <Image src="/logo.jpg" alt="MED-ID" width={32} height={32} className="rounded-lg" />
-              <span className="text-xl font-bold">{t('MED-ID')}</span>
+              <Image src="/logo.jpg" alt="MEDARCH" width={32} height={32} className="rounded-lg" />
+              <span className="text-xl font-bold">{t('MEDARCH')}</span>
             </Link>
             <p className="text-sm leading-relaxed text-gray-400">
-              {t('Your Medical Identity, Secured by Biometrics. MED-ID provides instant, secure access to your medical history when it matters most.')}
+              {t('Your Medical Identity, Secured by Biometrics. MEDARCH provides instant, secure access to your medical history when it matters most.')}
             </p>
             <div className="flex gap-3 pt-2">
               {['Security', 'Privacy', 'HIPAA'].map(badge => (
@@ -95,7 +95,7 @@ export default function PublicFooter() {
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="w-4 h-4 text-primary shrink-0" />
-                <a href="mailto:hello@med-id.com" className="text-sm text-gray-400 hover:text-white transition-colors">hello@med-id.com</a>
+                <a href="mailto:hello@medarch.com" className="text-sm text-gray-400 hover:text-white transition-colors">hello@medarch.com</a>
               </li>
             </ul>
             <div className="mt-6">
@@ -112,7 +112,7 @@ export default function PublicFooter() {
       <div className="border-t border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-xs text-gray-500">
-            &copy; {new Date().getFullYear()} {t('MED-ID')}. {t('All rights reserved.')}
+            &copy; {new Date().getFullYear()} {t('MEDARCH')}. {t('All rights reserved.')}
           </p>
           <div className="flex gap-4 text-xs text-gray-500">
             <Link href="#" className="hover:text-gray-300 transition-colors">{t('Privacy')}</Link>

@@ -19,7 +19,8 @@ const navItems = [
   { path: '/doctor/patients', label: 'My Patients', icon: Users },
   { path: '/doctor/appointments', label: 'Appointments', icon: CalendarDays },
   { path: '/doctor/diagnoses', label: 'Diagnoses', icon: Stethoscope },
-  { path: '/doctor/prescriptions', label: 'Prescriptions', icon: Pill },
+  { path: '/doctor/inn-prescriptions', label: 'INN Prescriptions', icon: Pill },
+  { path: '/doctor/prescriptions', label: 'Prescriptions', icon: Activity },
   { path: '/doctor/search', label: 'Patient Search', icon: Search },
 ];
 
@@ -28,6 +29,7 @@ const pageTitles: Record<string, string> = {
   '/doctor/patients': 'My Patients',
   '/doctor/appointments': 'Appointments',
   '/doctor/diagnoses': 'Diagnoses',
+  '/doctor/inn-prescriptions': 'INN Prescriptions',
   '/doctor/prescriptions': 'Prescriptions',
   '/doctor/search': 'Patient Search',
 };
@@ -47,7 +49,7 @@ export default function DoctorLayout({ children }: { children: React.ReactNode }
             <Activity className="w-5 h-5 text-white" />
           </div>
           <div>
-            <h1 className="text-base font-bold text-gray-900  tracking-tight">{t('MED-ID')}</h1>
+            <h1 className="text-base font-bold text-gray-900  tracking-tight">{t('MEDARCH')}</h1>
             <p className="text-[10px] text-gray-500  font-medium tracking-wider uppercase">{t('Doctor Panel')}</p>
           </div>
         </div>

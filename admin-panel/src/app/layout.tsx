@@ -9,9 +9,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "MED-ID - Tibbiy Identifikatsiyangiz, Biometriya bilan Himoyalangan",
+  title: "MEDARCH - Tibbiy Identifikatsiyangiz, Biometriya bilan Himoyalangan",
   description:
-    "MED-ID - bu biometrik tibbiy identifikatsiya platformasi bo'lib, sizning to'liq tibbiy tarixingizni xavfsiz saqlaydi va tezkor kirish imkonini beradi.",
+    "MEDARCH - bu biometrik tibbiy identifikatsiya platformasi bo'lib, sizning to'liq tibbiy tarixingizni xavfsiz saqlaydi va tezkor kirish imkonini beradi.",
 };
 
 export default function RootLayout({

@@ -47,7 +47,7 @@ export default function BlogPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900  leading-tight">
-              {t('MED-ID')}{' '}
+              {t('MEDARCH')}{' '}
               <span className="text-primary">{t('Blog')}</span>
             </h1>
             <p className="mt-6 text-lg text-gray-600  max-w-2xl mx-auto leading-relaxed">

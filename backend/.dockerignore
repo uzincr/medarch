@@ -1,4 +1,4 @@
-build/
-.gradle/
-*.log
-.env
+node_modules
+dist
+.git
+.vscode

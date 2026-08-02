@@ -10,7 +10,7 @@ import Link from 'next/link';
 import { t } from '@/lib/i18n';
 
 const clinicData = [
-  { id: 'CLN-001', name: 'Med-ID Central Hospital', address: '742 Evergreen Terrace, New York, NY', phone: '+1 (212) 555-0101', doctors: 45, patients: 12000, rating: 4.8 },
+  { id: 'CLN-001', name: 'Medarch Central Hospital', address: '742 Evergreen Terrace, New York, NY', phone: '+1 (212) 555-0101', doctors: 45, patients: 12000, rating: 4.8 },
   { id: 'CLN-002', name: 'Green Valley Medical Center', address: '123 Main Street, Los Angeles, CA', phone: '+1 (310) 555-0202', doctors: 32, patients: 8500, rating: 4.6 },
   { id: 'CLN-003', name: 'Pinecrest Health Clinic', address: '456 Oak Avenue, Chicago, IL', phone: '+1 (312) 555-0303', doctors: 18, patients: 5200, rating: 4.7 },
   { id: 'CLN-004', name: 'Riverside Medical Group', address: '789 Pine Road, Houston, TX', phone: '+1 (713) 555-0404', doctors: 56, patients: 15000, rating: 4.9 },
@@ -51,7 +51,7 @@ export default function PartnersPage() {
               <span className="text-primary">{t('Clinics & Hospitals')}</span>
             </h1>
             <p className="mt-6 text-lg text-gray-600  max-w-2xl mx-auto leading-relaxed">
-              {t('MED-ID is trusted by leading healthcare institutions worldwide. Find a partner clinic near you and experience the future of medical identity management.')}
+              {t('MEDARCH is trusted by leading healthcare institutions worldwide. Find a partner clinic near you and experience the future of medical identity management.')}
             </p>
           </motion.div>
         </div>
@@ -146,7 +146,7 @@ export default function PartnersPage() {
                 <span className="text-primary">{t('Partner')}</span>
               </h2>
               <p className="text-gray-600  leading-relaxed mb-6">
-                {t('Join our growing network of clinics, hospitals, and healthcare providers. Integrate MED-ID into your practice and offer your patients the gold standard in medical identity management.')}
+                {t('Join our growing network of clinics, hospitals, and healthcare providers. Integrate MEDARCH into your practice and offer your patients the gold standard in medical identity management.')}
               </p>
               <ul className="space-y-3 mb-8">
                 {[
@@ -180,7 +180,7 @@ export default function PartnersPage() {
                 <div className="text-center p-8">
                   <Handshake className="w-16 h-16 text-primary/30 mx-auto mb-4" />
                   <div className="text-lg font-semibold text-gray-900 ">{t('Join 3,200+ Partners')}</div>
-                  <div className="text-sm text-gray-500  mt-2">{t('Grow with MED-ID')}</div>
+                  <div className="text-sm text-gray-500  mt-2">{t('Grow with MEDARCH')}</div>
                 </div>
               </div>
             </motion.div>

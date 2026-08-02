@@ -20,7 +20,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     queueMicrotask(() => setMounted(true));
-    const stored = localStorage.getItem('medid-theme') as Theme | null;
+    const stored = localStorage.getItem('medarch-theme') as Theme | null;
     if (stored) {
       queueMicrotask(() => setTheme(stored));
       document.documentElement.classList.toggle('dark', stored === 'dark');
@@ -33,7 +33,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   const toggleTheme = () => {
     const next = theme === 'light' ? 'dark' : 'light';
     setTheme(next);
-    localStorage.setItem('medid-theme', next);
+    localStorage.setItem('medarch-theme', next);
     document.documentElement.classList.toggle('dark', next === 'dark');
   };
 

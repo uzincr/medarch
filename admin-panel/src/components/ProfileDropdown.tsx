@@ -30,7 +30,7 @@ export default function ProfileDropdown() {
         </div>
         <div className="hidden sm:block text-left">
           <p className="text-sm font-medium text-gray-900  leading-tight">Admin User</p>
-          <p className="text-[11px] text-gray-500  leading-tight">admin@medid.com</p>
+          <p className="text-[11px] text-gray-500  leading-tight">admin@medarch.com</p>
         </div>
         <ChevronDown className={cn('w-4 h-4 text-gray-400 transition-transform', open && 'rotate-180')} />
       </button>
@@ -46,7 +46,7 @@ export default function ProfileDropdown() {
           >
             <div className="px-4 py-3 border-b border-gray-100 ">
               <p className="text-sm font-medium text-gray-900 ">Admin User</p>
-              <p className="text-xs text-gray-500 ">admin@medid.com</p>
+              <p className="text-xs text-gray-500 ">admin@medarch.com</p>
               <span className="inline-block mt-1.5 px-2 py-0.5 text-[10px] font-semibold rounded-full bg-purple-50  text-purple-600 ">{t('Administrator')}</span>
             </div>
             <div className="py-1">
@@ -58,7 +58,7 @@ export default function ProfileDropdown() {
                 {t('Settings')}
               </button>
               <button
-                onClick={() => { document.cookie = 'medid_role=; path=/; max-age=0'; window.location.href = '/login'; }}
+                onClick={() => { document.cookie = 'medarch_role=; path=/; max-age=0'; window.location.href = '/login'; }}
                 className="w-full flex items-center gap-3 px-4 py-2.5 text-sm text-emergency hover:bg-emergency/5 transition-colors"
               >
                 <LogOut className="w-4 h-4" />

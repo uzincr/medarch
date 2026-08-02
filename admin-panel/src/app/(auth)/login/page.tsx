@@ -32,8 +32,8 @@ export default function LoginPage() {
       >
         <div className="glass-card rounded-3xl p-8 sm:p-10">
           <div className="flex flex-col items-center mb-8">
-            <Image src="/logo.jpg" alt="MED-ID" width={80} height={80} className="rounded-2xl mb-4 shadow-xl" />
-            <h1 className="text-2xl font-bold text-gray-900 ">{t('MED-ID')}</h1>
+            <Image src="/logo.jpg" alt="MEDARCH" width={80} height={80} className="rounded-2xl mb-4 shadow-xl" />
+            <h1 className="text-2xl font-bold text-gray-900 ">{t('MEDARCH')}</h1>
             <p className="text-sm text-gray-500  mt-1">{t('Biometric Medical Platform')}</p>
           </div>
 

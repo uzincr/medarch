@@ -53,7 +53,7 @@ export default function PatientSearchPage() {
       if (res.length > 0) {
         setQrPatient(res[0]);
       } else {
-        setQrError(t('No patient found with that MED-ID. Please try again.'));
+        setQrError(t('No patient found with that MEDARCH. Please try again.'));
       }
     } catch {
       setQrError(t('Search failed. Please try again.'));
@@ -66,7 +66,7 @@ export default function PatientSearchPage() {
     <div className="space-y-6">
       <div>
         <h2 className="text-2xl font-bold text-gray-900 ">{t('Patient Search')}</h2>
-        <p className="text-sm text-gray-500  mt-1">{t('Search by name, MED-ID, or phone number')}</p>
+        <p className="text-sm text-gray-500  mt-1">{t('Search by name, MEDARCH, or phone number')}</p>
       </div>
 
       <div className="flex items-center gap-2">
@@ -105,7 +105,7 @@ export default function PatientSearchPage() {
               <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
               <input
                 type="text"
-                placeholder={t('Search by name, MED-ID, or phone...')}
+                placeholder={t('Search by name, MEDARCH, or phone...')}
                 value={query}
                 onChange={e => setQuery(e.target.value)}
                 onKeyDown={e => e.key === 'Enter' && handleSearch()}
@@ -179,7 +179,7 @@ export default function PatientSearchPage() {
                 <Search className="w-10 h-10 text-gray-400 " />
               </div>
               <h3 className="text-lg font-semibold text-gray-900  mb-1">{t('Search Patients')}</h3>
-              <p className="text-sm text-gray-500  max-w-md mx-auto">{t('Enter a patient name, MED-ID, or phone number to find their profile.')}</p>
+              <p className="text-sm text-gray-500  max-w-md mx-auto">{t('Enter a patient name, MEDARCH, or phone number to find their profile.')}</p>
             </div>
           )}
         </>
@@ -200,7 +200,7 @@ export default function PatientSearchPage() {
                 <Camera className="w-16 h-16 text-primary/30" />
               </div>
             </div>
-            <p className="text-sm text-gray-500  text-center">{t('Position the QR code within the frame to scan. The camera will auto-detect MED-ID codes.')}</p>
+            <p className="text-sm text-gray-500  text-center">{t('Position the QR code within the frame to scan. The camera will auto-detect MEDARCH codes.')}</p>
             <div className="mt-4 flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-xs font-medium">
               <div className="w-2 h-2 rounded-full bg-primary pulse-dot" />
               {t('Camera Ready')}
@@ -214,14 +214,14 @@ export default function PatientSearchPage() {
             className="glass-card rounded-2xl p-6"
           >
             <h3 className="text-base font-semibold text-gray-900  mb-2">{t('Manual Entry')}</h3>
-            <p className="text-sm text-gray-500  mb-6">{t("Enter the patient's MED-ID number manually")}</p>
+            <p className="text-sm text-gray-500  mb-6">{t("Enter the patient's MEDARCH number manually")}</p>
 
             <div className="flex items-center gap-3 mb-6">
               <div className="relative flex-1">
                 <Scan className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
                 <input
                   type="text"
-                  placeholder={t('Enter MED-ID (e.g. PAT-001)')}
+                  placeholder={t('Enter MEDARCH (e.g. PAT-001)')}
                   value={manualId}
                   onChange={e => setManualId(e.target.value)}
                   onKeyDown={e => e.key === 'Enter' && handleQrLookup()}

@@ -1,8 +1,8 @@
 import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
-  appId: 'uz.medid.app',
-  appName: 'MED-ID',
+  appId: 'uz.medarch.app',
+  appName: 'MEDARCH',
   webDir: 'public',
   server: {
     url: 'http://192.168.23.175:3000',

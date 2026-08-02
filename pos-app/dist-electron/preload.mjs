@@ -1,0 +1,1 @@
+let e=require("electron");e.contextBridge.exposeInMainWorld(`electronAPI`,{searchAnalogs:t=>e.ipcRenderer.invoke(`search-analogs`,t)});

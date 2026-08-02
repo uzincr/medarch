@@ -1,0 +1,36 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+@source "../../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}";
+
+@theme {
+  --color-background: 210 40% 98%;
+  --color-foreground: 222.2 84% 4.9%;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+  background-image: 
+    radial-gradient(at 0% 0%, hsla(253,16%,7%,0.03) 0, transparent 50%), 
+    radial-gradient(at 50% 0%, hsla(225,39%,30%,0.03) 0, transparent 50%), 
+    radial-gradient(at 100% 0%, hsla(339,49%,30%,0.03) 0, transparent 50%);
+  background-attachment: fixed;
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-xl border border-white/50 shadow-[0_8px_30px_rgb(0,0,0,0.04)] rounded-2xl;
+  }
+
+  .glass-header {
+    @apply bg-white/60 backdrop-blur-2xl border-b border-white/40 sticky top-0 z-50 shadow-[0_4px_30px_rgb(0,0,0,0.02)];
+  }
+
+  .premium-gradient-text {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-indigo-600;
+  }
+
+  .stat-icon-glow {
+    filter: drop-shadow(0 0 12px rgba(59, 130, 246, 0.4));
+  }
+}

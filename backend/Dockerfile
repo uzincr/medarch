@@ -1,14 +1,17 @@
-FROM eclipse-temurin:21-jdk AS build
-WORKDIR /workspace/app
-COPY gradle gradle
-COPY build.gradle settings.gradle gradlew ./
-COPY src src
-RUN sed -i 's/\r$//' gradlew
-RUN chmod +x gradlew
-RUN ./gradlew build -x test
-
-FROM eclipse-temurin:21-jre
+FROM node:20-alpine AS builder
 WORKDIR /app
-COPY --from=build /workspace/app/build/libs/*.jar app.jar
-EXPOSE 8080
-ENTRYPOINT ["java","-jar","app.jar"]
+COPY package.json package-lock.json ./
+RUN npm ci
+COPY . .
+RUN npx prisma generate
+RUN npm run build
+
+FROM node:20-alpine
+WORKDIR /app
+COPY package.json package-lock.json ./
+RUN npm ci --only=production
+COPY --from=builder /app/dist ./dist
+COPY --from=builder /app/node_modules/@prisma ./node_modules/@prisma
+COPY --from=builder /app/node_modules/.prisma ./node_modules/.prisma
+EXPOSE 3000
+CMD ["npm", "run", "start:prod"]

@@ -21,7 +21,7 @@ const steps = [
     icon: <UserPlus className="w-8 h-8" />,
     title: t('Create Your Profile'),
     subtitle: t('Set up in under 5 minutes'),
-    desc: t('Download the MED-ID app and create your medical profile. Add your personal information, medical history, allergies, medications, and emergency contacts. Everything is encrypted from the moment you type it.'),
+    desc: t('Download the MEDARCH app and create your medical profile. Add your personal information, medical history, allergies, medications, and emergency contacts. Everything is encrypted from the moment you type it.'),
     details: [
       t('Download from App Store or Google Play'),
       t('Create account with email and phone'),
@@ -36,7 +36,7 @@ const steps = [
     icon: <Fingerprint className="w-8 h-8" />,
     title: t('Secure with Biometrics'),
     subtitle: t('Your identity, your fingerprint'),
-    desc: t('Link your biometric data — fingerprint or facial recognition — to your MED-ID profile. This ensures that only you can access your medical information. Your biometric data never leaves your device.'),
+    desc: t('Link your biometric data — fingerprint or facial recognition — to your MEDARCH profile. This ensures that only you can access your medical information. Your biometric data never leaves your device.'),
     details: [
       t('Enable fingerprint or Face ID'),
       t('Biometric data stored locally on device'),
@@ -51,9 +51,9 @@ const steps = [
     icon: <Share2 className="w-8 h-8" />,
     title: t('Share Instantly'),
     subtitle: t('Your data, your control'),
-    desc: t('Share your MED-ID with healthcare providers via QR code. In emergencies, first responders can scan your code to access critical information instantly. You control exactly what is shared and when.'),
+    desc: t('Share your MEDARCH with healthcare providers via QR code. In emergencies, first responders can scan your code to access critical information instantly. You control exactly what is shared and when.'),
     details: [
-      t('Generate your unique MED-ID QR code'),
+      t('Generate your unique MEDARCH QR code'),
       t('Share with clinics and hospitals'),
       t('Emergency access for first responders'),
       t('Real-time access notifications'),
@@ -76,7 +76,7 @@ export default function HowItWorksPage() {
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900  leading-tight">
               {t('How')}{' '}
-              <span className="text-primary">MED-ID</span> {t('Works')}
+              <span className="text-primary">MEDARCH</span> {t('Works')}
             </h1>
             <p className="mt-6 text-lg text-gray-600  max-w-2xl mx-auto leading-relaxed">
               {t('Three simple steps to secure your medical identity. Get started in minutes and gain peace of mind knowing your medical information is always available when needed.')}
@@ -147,7 +147,7 @@ export default function HowItWorksPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div {...fadeUp} className="text-center max-w-2xl mx-auto mb-14">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 ">
-              {t('Why Choose')} <span className="text-primary">MED-ID</span>
+              {t('Why Choose')} <span className="text-primary">MEDARCH</span>
             </h2>
             <p className="mt-4 text-gray-600 ">{t('Benefits that make a difference in your healthcare journey.')}</p>
           </motion.div>
@@ -187,7 +187,7 @@ export default function HowItWorksPage() {
               {t('Ready to Secure Your Medical Identity?')}
             </h2>
             <p className="text-lg text-gray-600  mb-8">
-              {t('Join 1.2 million+ users who trust MED-ID. Get started in under 5 minutes.')}
+              {t('Join 1.2 million+ users who trust MEDARCH. Get started in under 5 minutes.')}
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link

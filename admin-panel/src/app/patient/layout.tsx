@@ -7,13 +7,14 @@ import { cn } from '@/lib/utils';
 import {
   LayoutDashboard, UserCircle, FileText, Calendar,
   Phone, Bell, Shield, QrCode, Menu, X, LogOut,
-  Activity, ChevronRight
+  Activity, ChevronRight, Pill
 } from 'lucide-react';
 import { t } from '@/lib/i18n';
 
 const navItems = [
   { path: '/patient/dashboard', label: t('Dashboard'), icon: LayoutDashboard },
   { path: '/patient/profile', label: t('Medical Profile'), icon: UserCircle },
+  { path: '/patient/pill-reminder', label: t('Pill Reminder'), icon: Pill },
   { path: '/patient/documents', label: t('My Documents'), icon: FileText },
   { path: '/patient/appointments', label: t('My Appointments'), icon: Calendar },
   { path: '/patient/emergency-contacts', label: t('Emergency Contacts'), icon: Phone },
@@ -35,7 +36,7 @@ export default function PatientLayout({ children }: { children: React.ReactNode 
             <Activity className="w-5 h-5 text-white" />
           </div>
           <div>
-            <h1 className="text-base font-bold text-gray-900  tracking-tight">{t('MED-ID')}</h1>
+            <h1 className="text-base font-bold text-gray-900  tracking-tight">{t('MEDARCH')}</h1>
             <p className="text-[10px] text-gray-500  font-medium tracking-wider uppercase">{t('Patient Cabinet')}</p>
           </div>
         </div>
@@ -139,7 +140,7 @@ export default function PatientLayout({ children }: { children: React.ReactNode 
               <div>
                 <h1 className="text-lg sm:text-xl font-bold text-gray-900 ">{pageTitle}</h1>
                 <p className="text-xs text-gray-500  hidden sm:block">
-                  {t('MED-ID Biometric Medical Platform')}
+                  {t('MEDARCH Biometric Medical Platform')}
                 </p>
               </div>
             </div>

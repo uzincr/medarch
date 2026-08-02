@@ -7,7 +7,7 @@ const FIRST_NAMES = ['James', 'Mary', 'Robert', 'Patricia', 'John', 'Jennifer', 
 
 const LAST_NAMES = ['Smith', 'Johnson', 'Williams', 'Brown', 'Jones', 'Garcia', 'Miller', 'Davis', 'Rodriguez', 'Martinez', 'Hernandez', 'Lopez', 'Gonzalez', 'Wilson', 'Anderson', 'Thomas', 'Taylor', 'Moore', 'Jackson', 'Martin', 'Lee', 'Perez', 'Thompson', 'White', 'Harris', 'Sanchez', 'Clark', 'Ramirez', 'Lewis', 'Robinson'];
 
-const CLINIC_NAMES = ['Med-ID Central Hospital', 'Green Valley Medical Center', 'Pinecrest Health Clinic', 'Riverside Medical Group', 'Sunset Diagnostic Center', 'Harbor Health Partners', 'Maple Grove Pediatrics', 'Cedar Ridge Cardiology', 'Oakwood Surgical Center', 'Silver Lake Family Health', 'Bay Area Medical Associates', 'Crystal Run Healthcare', 'North Star Medical Clinic', 'Pacific Health Alliance', 'Summit Medical Group'];
+const CLINIC_NAMES = ['Medarch Central Hospital', 'Green Valley Medical Center', 'Pinecrest Health Clinic', 'Riverside Medical Group', 'Sunset Diagnostic Center', 'Harbor Health Partners', 'Maple Grove Pediatrics', 'Cedar Ridge Cardiology', 'Oakwood Surgical Center', 'Silver Lake Family Health', 'Bay Area Medical Associates', 'Crystal Run Healthcare', 'North Star Medical Clinic', 'Pacific Health Alliance', 'Summit Medical Group'];
 
 const CLINIC_ADDRESSES = ['742 Evergreen Terrace', '123 Main Street', '456 Oak Avenue', '789 Pine Road', '321 Maple Drive', '654 Elm Street', '987 Birch Lane', '147 Cedar Court', '258 Walnut Way', '369 Spruce Boulevard', '159 Lake View Drive', '753 Park Avenue', '951 Broadway', '357 Madison Avenue', '852 Sunset Boulevard'];
 
@@ -37,12 +37,12 @@ const sixMonthsAgo = new Date(now.getTime() - 180 * 24 * 60 * 60 * 1000);
 export const users: User[] = Array.from({ length: 48 }, (_, i) => ({
   id: `USR-${String(i + 1).padStart(4, '0')}`,
   name: `${randomFrom(FIRST_NAMES)} ${randomFrom(LAST_NAMES)}`,
-  email: `user${i + 1}@medid.com`,
+  email: `user${i + 1}@medarch.com`,
   role: randomFrom(['admin', 'doctor', 'nurse', 'receptionist', 'patient'] as const),
   status: randomFrom(['active', 'active', 'active', 'inactive', 'suspended'] as const),
   createdAt: randomDate(sixMonthsAgo, now),
 }));
-users[0] = { ...users[0], name: 'Admin User', email: 'admin@medid.com', role: 'admin', status: 'active' };
+users[0] = { ...users[0], name: 'Admin User', email: 'admin@medarch.com', role: 'admin', status: 'active' };
 
 export const clinics: Clinic[] = CLINIC_NAMES.map((name, i) => ({
   id: `CLN-${String(i + 1).padStart(3, '0')}`,
@@ -78,7 +78,7 @@ export const notifications: Notification[] = [
     type: 'Emergency',
     title: 'Critical System Alert',
     message: 'Unauthorized access attempt detected from IP 192.168.1.45. Immediate investigation required.',
-    recipients: ['admin@medid.com', 'security@medid.com'],
+    recipients: ['admin@medarch.com', 'security@medarch.com'],
     status: 'Sent',
     createdAt: new Date(now.getTime() - 2 * 60 * 60 * 1000).toISOString(),
   },
@@ -87,7 +87,7 @@ export const notifications: Notification[] = [
     type: 'Alert',
     title: 'Database Backup Completed',
     message: 'Scheduled database backup completed successfully. Total size: 4.2 GB.',
-    recipients: ['admin@medid.com'],
+    recipients: ['admin@medarch.com'],
     status: 'Sent',
     createdAt: new Date(now.getTime() - 5 * 60 * 60 * 1000).toISOString(),
   },
@@ -104,8 +104,8 @@ export const notifications: Notification[] = [
     id: 'NOTIF-004',
     type: 'Reminder',
     title: 'License Renewal',
-    message: 'Your MED-ID platform license will expire in 30 days. Please renew to continue uninterrupted service.',
-    recipients: ['admin@medid.com', 'billing@medid.com'],
+    message: 'Your MEDARCH platform license will expire in 30 days. Please renew to continue uninterrupted service.',
+    recipients: ['admin@medarch.com', 'billing@medarch.com'],
     status: 'Sent',
     createdAt: new Date(now.getTime() - 2 * 24 * 60 * 60 * 1000).toISOString(),
   },
@@ -114,7 +114,7 @@ export const notifications: Notification[] = [
     type: 'Emergency',
     title: 'Server Performance Warning',
     message: 'CPU usage has exceeded 90% on primary server. Consider scaling resources.',
-    recipients: ['admin@medid.com', 'devops@medid.com'],
+    recipients: ['admin@medarch.com', 'devops@medarch.com'],
     status: 'Pending',
     createdAt: new Date(now.getTime() - 30 * 60 * 1000).toISOString(),
   },
@@ -123,7 +123,7 @@ export const notifications: Notification[] = [
     type: 'Alert',
     title: 'New User Registration Spike',
     message: 'Over 50 new patient registrations in the last hour. Verify system capacity.',
-    recipients: ['admin@medid.com'],
+    recipients: ['admin@medarch.com'],
     status: 'Failed',
     createdAt: new Date(now.getTime() - 3 * 60 * 60 * 1000).toISOString(),
   },
@@ -132,7 +132,7 @@ export const notifications: Notification[] = [
     type: 'Update',
     title: 'Compliance Update',
     message: 'HIPAA compliance checklist has been updated. Review new requirements in the compliance dashboard.',
-    recipients: ['admin@medid.com', 'compliance@medid.com'],
+    recipients: ['admin@medarch.com', 'compliance@medarch.com'],
     status: 'Sent',
     createdAt: new Date(now.getTime() - 4 * 24 * 60 * 60 * 1000).toISOString(),
   },
@@ -150,7 +150,7 @@ export const notifications: Notification[] = [
     type: 'Emergency',
     title: 'Security Patch Required',
     message: 'Critical vulnerability identified in authentication module. Patch must be applied within 24 hours.',
-    recipients: ['admin@medid.com', 'security@medid.com', 'devops@medid.com'],
+    recipients: ['admin@medarch.com', 'security@medarch.com', 'devops@medarch.com'],
     status: 'Pending',
     createdAt: new Date(now.getTime() - 1 * 60 * 60 * 1000).toISOString(),
   },
@@ -159,7 +159,7 @@ export const notifications: Notification[] = [
     type: 'Alert',
     title: 'Storage Alert',
     message: 'System storage is at 85% capacity. Archive old records to free up space.',
-    recipients: ['admin@medid.com'],
+    recipients: ['admin@medarch.com'],
     status: 'Sent',
     createdAt: new Date(now.getTime() - 12 * 60 * 60 * 1000).toISOString(),
   },
@@ -168,7 +168,7 @@ export const notifications: Notification[] = [
     type: 'Update',
     title: 'API Deprecation Notice',
     message: 'Legacy API v1 will be deprecated on June 30. Migrate to API v2 to avoid service disruption.',
-    recipients: ['developers@medid.com', 'admin@medid.com'],
+    recipients: ['developers@medarch.com', 'admin@medarch.com'],
     status: 'Sent',
     createdAt: new Date(now.getTime() - 10 * 24 * 60 * 60 * 1000).toISOString(),
   },
@@ -597,15 +597,15 @@ export async function createNotification(data: { type: Notification['type']; tit
 // ========== LANDING PAGE DATA ==========
 
 export const testimonials: Testimonial[] = [
-  { id: 'TST-001', name: 'Dr. Sarah Chen', role: 'Cardiologist, Med-ID Central Hospital', avatar: 'SC', content: 'MED-ID has revolutionized how we access patient data. In emergency situations, every second counts, and this platform gives us instant access to critical medical information.', rating: 5 },
+  { id: 'TST-001', name: 'Dr. Sarah Chen', role: 'Cardiologist, Medarch Central Hospital', avatar: 'SC', content: 'MEDARCH has revolutionized how we access patient data. In emergency situations, every second counts, and this platform gives us instant access to critical medical information.', rating: 5 },
   { id: 'TST-002', name: 'James Rodriguez', role: 'Patient', avatar: 'JR', content: 'Having my entire medical history on my phone gives me peace of mind. The biometric security makes me feel confident that my data is safe.', rating: 5 },
   { id: 'TST-003', name: 'Dr. Emily Watson', role: 'Emergency Medicine Specialist', avatar: 'EW', content: 'The emergency access feature is a game-changer. When a patient comes in unconscious, we can immediately access blood type, allergies, and medications.', rating: 5 },
-  { id: 'TST-004', name: 'Michael Park', role: 'Clinic Director, Green Valley Medical', avatar: 'MP', content: 'Implementing MED-ID across our network of 12 clinics has streamlined our operations and improved patient outcomes significantly.', rating: 4 },
+  { id: 'TST-004', name: 'Michael Park', role: 'Clinic Director, Green Valley Medical', avatar: 'MP', content: 'Implementing MEDARCH across our network of 12 clinics has streamlined our operations and improved patient outcomes significantly.', rating: 4 },
   { id: 'TST-005', name: 'Lisa Thompson', role: 'Nurse, Riverside Medical Group', avatar: 'LT', content: 'The QR code system is incredibly intuitive. Patients love how easy it is to share their medical profiles securely.', rating: 5 },
 ];
 
 export const partners: Partner[] = [
-  { id: 'PTN-001', name: 'Med-ID Central Hospital', logo: 'MCH' },
+  { id: 'PTN-001', name: 'Medarch Central Hospital', logo: 'MCH' },
   { id: 'PTN-002', name: 'Green Valley Medical', logo: 'GVM' },
   { id: 'PTN-003', name: 'Riverside Medical Group', logo: 'RMG' },
   { id: 'PTN-004', name: 'Pacific Health Alliance', logo: 'PHA' },
@@ -618,23 +618,23 @@ export const partners: Partner[] = [
 export const blogPosts: BlogPost[] = [
   { id: 'BLG-001', title: 'The Future of Biometric Authentication in Healthcare', excerpt: 'How biometric technology is transforming patient data security and accessibility in modern healthcare systems.', content: 'Biometric authentication is rapidly becoming the gold standard for secure access control in healthcare...', author: 'Dr. Amanda Foster', category: 'Technology', image: '/blog/biometric.jpg', date: '2026-06-15', readTime: '5 min read' },
   { id: 'BLG-002', title: 'Emergency Medical Access: Why Every Second Matters', excerpt: 'In critical situations, immediate access to patient medical history can mean the difference between life and death.', content: 'Time is the most critical factor in emergency medicine. When a patient arrives at the ER unconscious...', author: 'Dr. Robert Kim', category: 'Emergency Care', image: '/blog/emergency.jpg', date: '2026-06-10', readTime: '4 min read' },
-  { id: 'BLG-003', title: 'MED-ID OneID: Your Universal Medical Identity', excerpt: 'Introducing a unified medical identity system that works across all healthcare providers.', content: 'OneID is our latest innovation designed to create a seamless, universal medical identity...', author: 'Product Team', category: 'Product', image: '/blog/oneid.jpg', date: '2026-06-05', readTime: '6 min read' },
-  { id: 'BLG-004', title: 'HIPAA Compliance in the Digital Age', excerpt: 'Understanding how MED-ID meets and exceeds HIPAA compliance requirements for patient data protection.', content: 'Data privacy and security are at the core of everything we build at MED-ID...', author: 'Sarah Mitchell', category: 'Security', image: '/blog/hipaa.jpg', date: '2026-05-28', readTime: '7 min read' },
+  { id: 'BLG-003', title: 'MEDARCH OneID: Your Universal Medical Identity', excerpt: 'Introducing a unified medical identity system that works across all healthcare providers.', content: 'OneID is our latest innovation designed to create a seamless, universal medical identity...', author: 'Product Team', category: 'Product', image: '/blog/oneid.jpg', date: '2026-06-05', readTime: '6 min read' },
+  { id: 'BLG-004', title: 'HIPAA Compliance in the Digital Age', excerpt: 'Understanding how MEDARCH meets and exceeds HIPAA compliance requirements for patient data protection.', content: 'Data privacy and security are at the core of everything we build at MEDARCH...', author: 'Sarah Mitchell', category: 'Security', image: '/blog/hipaa.jpg', date: '2026-05-28', readTime: '7 min read' },
   { id: 'BLG-005', title: 'Digital Prescriptions: The End of Paper Scripts', excerpt: 'How electronic prescribing is reducing errors and improving patient medication adherence.', content: 'The transition from paper prescriptions to digital formats is revolutionizing medication management...', author: 'Dr. James Wilson', category: 'Features', image: '/blog/prescriptions.jpg', date: '2026-05-20', readTime: '5 min read' },
-  { id: 'BLG-006', title: 'Partner Spotlight: Med-ID Central Hospital', excerpt: 'How our flagship partner clinic is leveraging MED-ID to improve patient care across the board.', content: 'Med-ID Central Hospital has been at the forefront of adopting digital health solutions...', author: 'Editorial Team', category: 'Partners', image: '/blog/partner.jpg', date: '2026-05-15', readTime: '4 min read' },
+  { id: 'BLG-006', title: 'Partner Spotlight: Medarch Central Hospital', excerpt: 'How our flagship partner clinic is leveraging MEDARCH to improve patient care across the board.', content: 'Medarch Central Hospital has been at the forefront of adopting digital health solutions...', author: 'Editorial Team', category: 'Partners', image: '/blog/partner.jpg', date: '2026-05-15', readTime: '4 min read' },
 ];
 
 export const faqItems: FAQItem[] = [
-  { id: 'FAQ-001', question: 'What is MED-ID?', answer: 'MED-ID is a biometric medical identity platform that securely stores and provides instant access to your complete medical history. It uses advanced encryption and biometric authentication to ensure your data is always protected while being available when you need it most.', category: 'General' },
-  { id: 'FAQ-002', question: 'How does biometric authentication work?', answer: 'MED-ID uses your unique biometric characteristics — fingerprint or facial recognition — to verify your identity. This ensures that only you can access your medical profile. The biometric data is stored locally on your device using secure enclave technology.', category: 'Security' },
-  { id: 'FAQ-003', question: 'Is my medical data secure?', answer: 'Absolutely. MED-ID employs end-to-end encryption, biometric authentication, and complies with HIPAA and GDPR regulations. Your data is encrypted both in transit and at rest, and you have full control over who can access your information.', category: 'Security' },
-  { id: 'FAQ-004', question: 'How does emergency access work?', answer: 'In an emergency, authorized medical staff can scan your MED-ID QR code or use your MED-ID number to access critical information like blood type, allergies, and chronic conditions. This access is logged and you receive an immediate notification.', category: 'Emergency' },
-  { id: 'FAQ-005', question: 'Can I use MED-ID outside my country?', answer: 'Yes! MED-ID OneID is designed to work globally. Partner clinics and hospitals worldwide can access your medical information with your consent, making it ideal for travelers.', category: 'General' },
+  { id: 'FAQ-001', question: 'What is MEDARCH?', answer: 'MEDARCH is a biometric medical identity platform that securely stores and provides instant access to your complete medical history. It uses advanced encryption and biometric authentication to ensure your data is always protected while being available when you need it most.', category: 'General' },
+  { id: 'FAQ-002', question: 'How does biometric authentication work?', answer: 'MEDARCH uses your unique biometric characteristics — fingerprint or facial recognition — to verify your identity. This ensures that only you can access your medical profile. The biometric data is stored locally on your device using secure enclave technology.', category: 'Security' },
+  { id: 'FAQ-003', question: 'Is my medical data secure?', answer: 'Absolutely. MEDARCH employs end-to-end encryption, biometric authentication, and complies with HIPAA and GDPR regulations. Your data is encrypted both in transit and at rest, and you have full control over who can access your information.', category: 'Security' },
+  { id: 'FAQ-004', question: 'How does emergency access work?', answer: 'In an emergency, authorized medical staff can scan your MEDARCH QR code or use your MEDARCH number to access critical information like blood type, allergies, and chronic conditions. This access is logged and you receive an immediate notification.', category: 'Emergency' },
+  { id: 'FAQ-005', question: 'Can I use MEDARCH outside my country?', answer: 'Yes! MEDARCH OneID is designed to work globally. Partner clinics and hospitals worldwide can access your medical information with your consent, making it ideal for travelers.', category: 'General' },
   { id: 'FAQ-006', question: 'What information is shared during emergency access?', answer: 'During emergency access, only vital information is shared: blood type, allergies, chronic diseases, current medications, and emergency contacts. Full medical history requires your explicit consent.', category: 'Emergency' },
-  { id: 'FAQ-007', question: 'How do I get started?', answer: 'Simply download the MED-ID app from the App Store or Google Play, create your profile, and complete the biometric setup. The process takes less than 5 minutes. You can then share your MED-ID with your healthcare provider.', category: 'General' },
-  { id: 'FAQ-008', question: 'Is MED-ID free?', answer: 'The basic MED-ID profile is free for all users. Premium features including expanded storage, family accounts, and advanced analytics are available through subscription plans.', category: 'General' },
-  { id: 'FAQ-009', question: 'Can I add my family members?', answer: 'Yes, you can manage medical profiles for your children or elderly parents under your account. Each family member gets their own secure MED-ID profile.', category: 'General' },
-  { id: 'FAQ-010', question: 'What happens if I lose my phone?', answer: 'Your MED-ID data is securely backed up in the cloud. You can restore your profile on a new device using your credentials and biometric verification. You can also remotely deactivate access from the web dashboard.', category: 'Security' },
+  { id: 'FAQ-007', question: 'How do I get started?', answer: 'Simply download the MEDARCH app from the App Store or Google Play, create your profile, and complete the biometric setup. The process takes less than 5 minutes. You can then share your MEDARCH with your healthcare provider.', category: 'General' },
+  { id: 'FAQ-008', question: 'Is MEDARCH free?', answer: 'The basic MEDARCH profile is free for all users. Premium features including expanded storage, family accounts, and advanced analytics are available through subscription plans.', category: 'General' },
+  { id: 'FAQ-009', question: 'Can I add my family members?', answer: 'Yes, you can manage medical profiles for your children or elderly parents under your account. Each family member gets their own secure MEDARCH profile.', category: 'General' },
+  { id: 'FAQ-010', question: 'What happens if I lose my phone?', answer: 'Your MEDARCH data is securely backed up in the cloud. You can restore your profile on a new device using your credentials and biometric verification. You can also remotely deactivate access from the web dashboard.', category: 'Security' },
 ];
 
 export const features: Feature[] = [
@@ -830,14 +830,14 @@ export async function revokeSession(patientId: string, sessionId: string): Promi
 // ========== EMERGENCY STAFF DATA ==========
 
 export const emergencyStaffList: EmergencyStaff[] = [
-  { id: 'ES-001', name: 'Dr. James Wilson', email: 'jwilson@emergency.medid.com', phone: '+1 (555) 111-0001', role: 'emergency_doctor', status: 'on_duty', clinic: 'Med-ID Central Hospital', createdAt: '2025-01-15' },
-  { id: 'ES-002', name: 'Nurse Sarah Johnson', email: 'sjohnson@emergency.medid.com', phone: '+1 (555) 111-0002', role: 'emergency_nurse', status: 'on_duty', clinic: 'Med-ID Central Hospital', createdAt: '2025-03-20' },
-  { id: 'ES-003', name: 'Paramedic Mike Torres', email: 'mtorres@emergency.medid.com', phone: '+1 (555) 111-0003', role: 'paramedic', status: 'available', clinic: 'Green Valley Medical Center', createdAt: '2025-02-10' },
-  { id: 'ES-004', name: 'Dispatcher Lisa Park', email: 'lpark@emergency.medid.com', phone: '+1 (555) 111-0004', role: 'dispatcher', status: 'on_duty', clinic: 'Riverside Medical Group', createdAt: '2025-04-05' },
-  { id: 'ES-005', name: 'Dr. Emily Chen', email: 'echen@emergency.medid.com', phone: '+1 (555) 111-0005', role: 'emergency_doctor', status: 'off_duty', clinic: 'Pinecrest Health Clinic', createdAt: '2025-01-01' },
-  { id: 'ES-006', name: 'Nurse Robert Miller', email: 'rmiller@emergency.medid.com', phone: '+1 (555) 111-0006', role: 'emergency_nurse', status: 'available', clinic: 'Med-ID Central Hospital', createdAt: '2025-05-12' },
-  { id: 'ES-007', name: 'Paramedic Jessica Lee', email: 'jlee@emergency.medid.com', phone: '+1 (555) 111-0007', role: 'paramedic', status: 'on_duty', clinic: 'Sunset Diagnostic Center', createdAt: '2025-06-01' },
-  { id: 'ES-008', name: 'Dispatcher David Brown', email: 'dbrown@emergency.medid.com', phone: '+1 (555) 111-0008', role: 'dispatcher', status: 'available', clinic: 'Harbor Health Partners', createdAt: '2025-02-28' },
+  { id: 'ES-001', name: 'Dr. James Wilson', email: 'jwilson@emergency.medarch.com', phone: '+1 (555) 111-0001', role: 'emergency_doctor', status: 'on_duty', clinic: 'Medarch Central Hospital', createdAt: '2025-01-15' },
+  { id: 'ES-002', name: 'Nurse Sarah Johnson', email: 'sjohnson@emergency.medarch.com', phone: '+1 (555) 111-0002', role: 'emergency_nurse', status: 'on_duty', clinic: 'Medarch Central Hospital', createdAt: '2025-03-20' },
+  { id: 'ES-003', name: 'Paramedic Mike Torres', email: 'mtorres@emergency.medarch.com', phone: '+1 (555) 111-0003', role: 'paramedic', status: 'available', clinic: 'Green Valley Medical Center', createdAt: '2025-02-10' },
+  { id: 'ES-004', name: 'Dispatcher Lisa Park', email: 'lpark@emergency.medarch.com', phone: '+1 (555) 111-0004', role: 'dispatcher', status: 'on_duty', clinic: 'Riverside Medical Group', createdAt: '2025-04-05' },
+  { id: 'ES-005', name: 'Dr. Emily Chen', email: 'echen@emergency.medarch.com', phone: '+1 (555) 111-0005', role: 'emergency_doctor', status: 'off_duty', clinic: 'Pinecrest Health Clinic', createdAt: '2025-01-01' },
+  { id: 'ES-006', name: 'Nurse Robert Miller', email: 'rmiller@emergency.medarch.com', phone: '+1 (555) 111-0006', role: 'emergency_nurse', status: 'available', clinic: 'Medarch Central Hospital', createdAt: '2025-05-12' },
+  { id: 'ES-007', name: 'Paramedic Jessica Lee', email: 'jlee@emergency.medarch.com', phone: '+1 (555) 111-0007', role: 'paramedic', status: 'on_duty', clinic: 'Sunset Diagnostic Center', createdAt: '2025-06-01' },
+  { id: 'ES-008', name: 'Dispatcher David Brown', email: 'dbrown@emergency.medarch.com', phone: '+1 (555) 111-0008', role: 'dispatcher', status: 'available', clinic: 'Harbor Health Partners', createdAt: '2025-02-28' },
 ];
 
 export async function getEmergencyStaffList(): Promise<EmergencyStaff[]> {

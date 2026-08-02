@@ -139,7 +139,7 @@ export default function ClinicsPage() {
         }
       >
         <div className="space-y-4">
-          <FormInput label={t('Clinic Name')} value={form.name} onChange={e => setForm({ ...form, name: e.target.value })} error={formErrors.name} placeholder="Med-ID Central Hospital" />
+          <FormInput label={t('Clinic Name')} value={form.name} onChange={e => setForm({ ...form, name: e.target.value })} error={formErrors.name} placeholder="Medarch Central Hospital" />
           <FormInput label={t('Address')} value={form.address} onChange={e => setForm({ ...form, address: e.target.value })} error={formErrors.address} placeholder="123 Main Street" />
           <FormInput label={t('Phone')} value={form.phone} onChange={e => setForm({ ...form, phone: e.target.value })} error={formErrors.phone} placeholder="+1 (555) 123-4567" />
           <FormInput label={t('Status')} as="select" value={form.status} onChange={e => setForm({ ...form, status: e.target.value as Clinic['status'] })} options={STATUS_OPTIONS} />

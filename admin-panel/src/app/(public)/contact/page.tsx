@@ -201,7 +201,7 @@ export default function ContactPage() {
                 {
                   icon: <Mail className="w-5 h-5" />,
                   title: t('Email Us'),
-                  content: 'hello@med-id.com',
+                  content: 'hello@medarch.com',
                   sub: t('We respond within 24 hours'),
                 },
                 {

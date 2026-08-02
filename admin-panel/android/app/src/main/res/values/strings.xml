@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">MED-ID</string>
-    <string name="title_activity_main">MED-ID</string>
-    <string name="package_name">uz.medid.app</string>
-    <string name="custom_url_scheme">uz.medid.app</string>
+    <string name="app_name">MEDARCH</string>
+    <string name="title_activity_main">MEDARCH</string>
+    <string name="package_name">uz.medarch.app</string>
+    <string name="custom_url_scheme">uz.medarch.app</string>
 </resources>

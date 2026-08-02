@@ -50,7 +50,7 @@ export default function QRCodePage() {
     ctx.fillStyle = '#FFFFFF';
     ctx.font = 'bold 20px system-ui, sans-serif';
     ctx.textAlign = 'center';
-    ctx.fillText(t('MED-ID'), 200, 45);
+    ctx.fillText(t('MEDARCH'), 200, 45);
     ctx.font = '12px system-ui, sans-serif';
     ctx.fillStyle = 'rgba(255,255,255,0.8)';
     ctx.fillText(t('Patient Medical Identity'), 200, 68);
@@ -107,23 +107,23 @@ export default function QRCodePage() {
 
     ctx.fillStyle = 'rgba(15, 111, 255, 0.1)';
     ctx.font = '9px system-ui, sans-serif';
-    ctx.fillText(t('MED-ID Biometric Medical Platform'), 200, 450);
+    ctx.fillText(t('MEDARCH Biometric Medical Platform'), 200, 450);
 
     const link = document.createElement('a');
-    link.download = `med-id-qr-${patientId}.png`;
+    link.download = `medarch-qr-${patientId}.png`;
     link.href = canvas.toDataURL('image/png');
     link.click();
   };
 
   const handleShare = async () => {
     const shareData = {
-      title: 'MED-ID ' + t('QR Code'),
-      text: `MED-ID ${t('Patient')}: ${profile?.name} (${patientId})`,
+      title: 'MEDARCH ' + t('QR Code'),
+      text: `MEDARCH ${t('Patient')}: ${profile?.name} (${patientId})`,
     };
     if (navigator.share) {
       try { await navigator.share(shareData); } catch { /* ignore */ }
     } else {
-      await navigator.clipboard.writeText(`MED-ID ${t('Patient')}: ${profile?.name} (${patientId})`);
+      await navigator.clipboard.writeText(`MEDARCH ${t('Patient')}: ${profile?.name} (${patientId})`);
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     }

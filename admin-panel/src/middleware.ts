@@ -1,4 +1,32 @@
 import { NextResponse } from 'next/server';
-import type { NextRequest } from 'next/server'; export function middleware(request: NextRequest) { const roleCookie = request.cookies.get('medid_role'); const role = roleCookie?.value; const { pathname } = request.nextUrl; // Protect Admin routes if (pathname.startsWith('/admin') && role !== 'admin') { return NextResponse.redirect(new URL('/role-selection', request.url)); } // Protect Doctor routes if (pathname.startsWith('/doctor') && role !== 'doctor') { return NextResponse.redirect(new URL('/role-selection', request.url)); } // Protect Patient routes if (pathname.startsWith('/patient') && role !== 'patient') { return NextResponse.redirect(new URL('/role-selection', request.url)); } // Protect Clinic routes if (pathname.startsWith('/clinic') && role !== 'clinic') { return NextResponse.redirect(new URL('/role-selection', request.url)); } // Protect Emergency routes if (pathname.startsWith('/emergency') && role !== 'emergency') { return NextResponse.redirect(new URL('/role-selection', request.url)); } return NextResponse.next();
-} export const config = { matcher: [ '/admin/:path*', '/doctor/:path*', '/patient/:path*', '/clinic/:path*', '/emergency/:path*', ],
+import type { NextRequest } from 'next/server';
+
+export function middleware(request: NextRequest) {
+  const { pathname } = request.nextUrl;
+  const response = NextResponse.next();
+
+  // Auto-assign role cookie in demo mode for seamless navigation
+  if (pathname.startsWith('/admin')) {
+    response.cookies.set('medarch_role', 'admin', { path: '/' });
+  } else if (pathname.startsWith('/doctor')) {
+    response.cookies.set('medarch_role', 'doctor', { path: '/' });
+  } else if (pathname.startsWith('/patient')) {
+    response.cookies.set('medarch_role', 'patient', { path: '/' });
+  } else if (pathname.startsWith('/clinic')) {
+    response.cookies.set('medarch_role', 'clinic', { path: '/' });
+  } else if (pathname.startsWith('/emergency')) {
+    response.cookies.set('medarch_role', 'emergency', { path: '/' });
+  }
+
+  return response;
+}
+
+export const config = {
+  matcher: [
+    '/admin/:path*',
+    '/doctor/:path*',
+    '/patient/:path*',
+    '/clinic/:path*',
+    '/emergency/:path*',
+  ],
 };

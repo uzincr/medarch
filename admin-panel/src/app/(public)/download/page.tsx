@@ -35,10 +35,10 @@ export default function DownloadPage() {
             <motion.div initial={{ opacity: 0, x: -40 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.6 }}>
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900  leading-tight">
                 {t('Download')}{' '}
-                <span className="text-primary">{t('MED-ID')}</span>
+                <span className="text-primary">{t('MEDARCH')}</span>
               </h1>
               <p className="mt-6 text-lg text-gray-600  leading-relaxed max-w-xl">
-                {t('Get the MED-ID app and secure your medical identity today. Available on iOS, Android, and coming soon to desktop.')}
+                {t('Get the MEDARCH app and secure your medical identity today. Available on iOS, Android, and coming soon to desktop.')}
               </p>
               <div className="flex flex-wrap gap-4 mt-8">
                 <button className="inline-flex items-center gap-3 px-6 py-3.5 bg-gray-900  text-white  font-semibold rounded-xl hover:bg-gray-800  transition-all shadow-lg">
@@ -107,7 +107,7 @@ export default function DownloadPage() {
               <span className="text-primary">{t('All Platforms')}</span>
             </h2>
             <p className="mt-4 text-gray-600 ">
-              {t('MED-ID works seamlessly across all your devices. Your medical identity travels with you.')}
+              {t('MEDARCH works seamlessly across all your devices. Your medical identity travels with you.')}
             </p>
           </motion.div>
           <div className="grid sm:grid-cols-3 gap-6">
@@ -127,7 +127,7 @@ export default function DownloadPage() {
               {
                 icon: <Monitor className="w-10 h-10" />,
                 title: t('Web Dashboard'),
-                desc: t('Access your MED-ID profile from any browser. Full functionality on desktop and tablet.'),
+                desc: t('Access your MEDARCH profile from any browser. Full functionality on desktop and tablet.'),
                 badge: t('Coming Soon'),
               },
             ].map((platform, i) => (
@@ -191,7 +191,7 @@ export default function DownloadPage() {
               {t('Ready to Take Control of Your Medical Identity?')}
             </h2>
             <p className="text-lg text-gray-600  mb-8">
-              {t('Download MED-ID today and join millions who trust us with their medical data.')}
+              {t('Download MEDARCH today and join millions who trust us with their medical data.')}
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <button className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-white font-semibold rounded-xl hover:bg-primary-dark transition-all shadow-lg shadow-primary/25">

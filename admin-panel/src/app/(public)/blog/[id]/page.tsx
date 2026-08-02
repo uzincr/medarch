@@ -122,7 +122,7 @@ export default function BlogPostPage() {
                     providing a level of security that is both more convenient and substantially more robust.
                   </p>
                   <p>
-                    The MED-ID platform leverages cutting-edge biometric technology including fingerprint scanning, 
+                    The MEDARCH platform leverages cutting-edge biometric technology including fingerprint scanning, 
                     facial recognition, and voice authentication to create a multi-layered security framework. 
                     Each biometric factor adds an additional barrier against unauthorized access while maintaining 
                     the speed and ease of use that medical professionals require in time-sensitive situations.
@@ -161,7 +161,7 @@ export default function BlogPostPage() {
                   </div>
                   <div>
                     <div className="font-medium text-gray-900  text-sm">{post.author}</div>
-                    <div className="text-xs text-gray-400">{t('MED-ID Content Team')}</div>
+                    <div className="text-xs text-gray-400">{t('MEDARCH Content Team')}</div>
                   </div>
                 </div>
                 <p className="text-sm text-gray-500  leading-relaxed">
@@ -197,7 +197,7 @@ export default function BlogPostPage() {
                 <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mx-auto mb-3">
                   <User className="w-6 h-6 text-primary" />
                 </div>
-                <h3 className="font-semibold text-gray-900  mb-2">{t('Get MED-ID')}</h3>
+                <h3 className="font-semibold text-gray-900  mb-2">{t('Get MEDARCH')}</h3>
                 <p className="text-sm text-gray-500  mb-4">
                   {t('Secure your medical identity today.')}
                 </p>

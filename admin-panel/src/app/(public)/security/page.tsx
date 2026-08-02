@@ -29,12 +29,12 @@ const securityFeatures = [
   {
     icon: <Fingerprint className="w-6 h-6" />,
     title: t('Biometric Authentication'),
-    desc: t('Your fingerprint and facial recognition data never leave your device. MED-ID uses your phone\'s secure enclave to process biometric verification locally, ensuring your unique biometric markers remain private.'),
+    desc: t('Your fingerprint and facial recognition data never leave your device. MEDARCH uses your phone\'s secure enclave to process biometric verification locally, ensuring your unique biometric markers remain private.'),
   },
   {
     icon: <Server className="w-6 h-6" />,
     title: t('Zero-Knowledge Architecture'),
-    desc: t('MED-ID operates on a zero-knowledge principle. We cannot access or view your medical data. Only you and authorized healthcare providers can decrypt and view your information.'),
+    desc: t('MEDARCH operates on a zero-knowledge principle. We cannot access or view your medical data. Only you and authorized healthcare providers can decrypt and view your information.'),
   },
   {
     icon: <Eye className="w-6 h-6" />,
@@ -184,7 +184,7 @@ export default function SecurityPage() {
                 <span className="text-primary">{t('Encryption')}</span>
               </h2>
               <p className="text-gray-600  leading-relaxed mb-6">
-                {t('MED-ID uses AES-256 encryption, the same standard trusted by banks, governments, and military organizations worldwide. Your medical data is encrypted before it leaves your device and remains encrypted until you or an authorized healthcare provider accesses it.')}
+                {t('MEDARCH uses AES-256 encryption, the same standard trusted by banks, governments, and military organizations worldwide. Your medical data is encrypted before it leaves your device and remains encrypted until you or an authorized healthcare provider accesses it.')}
               </p>
               <div className="space-y-4">
                 {[
@@ -299,7 +299,7 @@ export default function SecurityPage() {
               {t('Ready to Experience True Security?')}
             </h2>
             <p className="text-lg text-gray-600  mb-8">
-              {t('Your medical data deserves the best protection. Get started with MED-ID today.')}
+              {t('Your medical data deserves the best protection. Get started with MEDARCH today.')}
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link

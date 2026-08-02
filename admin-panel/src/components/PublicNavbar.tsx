@@ -58,8 +58,8 @@ export default function PublicNavbar() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16 lg:h-20">
             <Link href="/" className="flex items-center gap-2 hover:opacity-80 transition-opacity">
-              <Image src="/logo.jpg" alt="MED-ID" width={32} height={32} className="rounded-lg" />
-              <span className="text-xl font-bold tracking-tight text-primary">{t('MED-ID')}</span>
+              <Image src="/logo.jpg" alt="MEDARCH" width={32} height={32} className="rounded-lg" />
+              <span className="text-xl font-bold tracking-tight text-primary">{t('MEDARCH')}</span>
             </Link>
 
             <div className="hidden lg:flex items-center gap-1">

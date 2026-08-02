@@ -67,7 +67,7 @@ export default function FAQPage() {
               <span className="text-primary">{t('Questions')}</span>
             </h1>
             <p className="mt-6 text-lg text-gray-600  max-w-2xl mx-auto leading-relaxed">
-              {t("Everything you need to know about MED-ID. Can't find what you're looking for? Feel free to contact our support team.")}
+              {t("Everything you need to know about MEDARCH. Can't find what you're looking for? Feel free to contact our support team.")}
             </p>
           </motion.div>
         </div>
