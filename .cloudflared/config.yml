@@ -4,6 +4,8 @@ credentials-file: /etc/cloudflared/8a671c54-e4e9-49a0-9c1f-26ea7f5d6f60.json
 ingress:
   - hostname: medarch.uzinc.uz
     service: http://admin-panel:3000
+  - hostname: medarch-api.uzinc.uz
+    service: http://backend:3000
   - hostname: api.medarch.uzinc.uz
     service: http://backend:3000
   - service: http_status:404
