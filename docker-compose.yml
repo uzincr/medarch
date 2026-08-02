@@ -40,11 +40,19 @@ services:
       dockerfile: Dockerfile
     container_name: medarch_admin_panel
     environment:
-      NEXT_PUBLIC_API_URL: "http://localhost:3001"
+      NEXT_PUBLIC_API_URL: "https://api.medarch.uzinc.uz"
     ports:
       - "3005:3000"
     depends_on:
       - backend
+    restart: unless-stopped
+
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: medarch_cloudflared
+    command: tunnel run medarch_tunnel
+    volumes:
+      - ./.cloudflared:/etc/cloudflared
     restart: unless-stopped
 
 volumes:
